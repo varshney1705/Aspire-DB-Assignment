@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "BnQVSB9/MBNdjCP/MkEnm9YcMvY4vG0NkgkhPnnmJYc=",
+  "Source": "MyAspireApp.ApiService",
+  "BasePath": "_content/MyAspireApp.ApiService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/MyAspireApp.ApiService.props" />
+</Project>

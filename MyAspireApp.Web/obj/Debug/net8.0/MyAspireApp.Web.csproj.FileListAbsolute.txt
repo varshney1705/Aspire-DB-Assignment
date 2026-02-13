@@ -1,0 +1,6 @@
+/home/nashtech/AspireAssignment/MyAspireApp.Web/obj/Debug/net8.0/MyAspireApp.Web.csproj.AssemblyReference.cache
+/home/nashtech/AspireAssignment/MyAspireApp.Web/obj/Debug/net8.0/MyAspireApp.Web.GeneratedMSBuildEditorConfig.editorconfig
+/home/nashtech/AspireAssignment/MyAspireApp.Web/obj/Debug/net8.0/MyAspireApp.Web.AssemblyInfoInputs.cache
+/home/nashtech/AspireAssignment/MyAspireApp.Web/obj/Debug/net8.0/MyAspireApp.Web.AssemblyInfo.cs
+/home/nashtech/AspireAssignment/MyAspireApp.Web/obj/Debug/net8.0/MyAspireApp.Web.csproj.CoreCompileInputs.cache
+/home/nashtech/AspireAssignment/MyAspireApp.Web/obj/Debug/net8.0/MyAspireApp.Web.MvcApplicationPartsAssemblyInfo.cache

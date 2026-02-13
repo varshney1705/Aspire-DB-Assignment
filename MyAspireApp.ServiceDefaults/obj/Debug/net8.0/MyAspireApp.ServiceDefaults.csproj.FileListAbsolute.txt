@@ -1,0 +1,12 @@
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/bin/Debug/net8.0/MyAspireApp.ServiceDefaults.deps.json
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/bin/Debug/net8.0/MyAspireApp.ServiceDefaults.dll
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/bin/Debug/net8.0/MyAspireApp.ServiceDefaults.pdb
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/obj/Debug/net8.0/MyAspireApp.ServiceDefaults.csproj.AssemblyReference.cache
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/obj/Debug/net8.0/MyAspireApp.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/obj/Debug/net8.0/MyAspireApp.ServiceDefaults.AssemblyInfoInputs.cache
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/obj/Debug/net8.0/MyAspireApp.ServiceDefaults.AssemblyInfo.cs
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/obj/Debug/net8.0/MyAspireApp.ServiceDefaults.csproj.CoreCompileInputs.cache
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/obj/Debug/net8.0/MyAspireApp.ServiceDefaults.dll
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/obj/Debug/net8.0/refint/MyAspireApp.ServiceDefaults.dll
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/obj/Debug/net8.0/MyAspireApp.ServiceDefaults.pdb
+/home/nashtech/AspireAssignment/MyAspireApp.ServiceDefaults/obj/Debug/net8.0/ref/MyAspireApp.ServiceDefaults.dll
